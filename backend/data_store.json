@@ -1,0 +1,426 @@
+{
+  "users": [
+    {
+      "id": "demo_student_01",
+      "email": "student@aistudyplanner.ai",
+      "hashed_password": "807928dd792624c0e7fda6c290da9be4b5b60bfa894ada0d175bd2afbe4fb5b6",
+      "full_name": "Study Planner",
+      "target_exam_name": "Semester Finals 2026",
+      "daily_target_hours": 4.5,
+      "weekend_target_hours": 7.0,
+      "preferred_study_time": "morning",
+      "pomodoro_work_minutes": 25,
+      "pomodoro_break_minutes": 5,
+      "anthropic_api_key": "",
+      "streak_days": 5,
+      "total_xp": 820,
+      "level": 3,
+      "created_at": "2026-08-16T06:52:41.267616"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "subj_ai_ml_01",
+      "user_id": "demo_student_01",
+      "name": "Machine Learning & Neural Nets",
+      "code": "CS-401",
+      "color": "#8B5CF6",
+      "exam_date": "2026-08-30",
+      "target_score": 95,
+      "topics": [
+        {
+          "id": "top_ml_1",
+          "name": "Backpropagation & Gradient Descent",
+          "difficulty": "Hard",
+          "estimated_hours": 3.0,
+          "priority": "High",
+          "is_completed": true,
+          "confidence_score": 85,
+          "notes": "Chain rule applications in multi-layer perceptrons."
+        },
+        {
+          "id": "top_ml_2",
+          "name": "Transformer Architecture & Self-Attention",
+          "difficulty": "Hard",
+          "estimated_hours": 4.0,
+          "priority": "High",
+          "is_completed": false,
+          "confidence_score": 45,
+          "notes": "Query-Key-Value projection matrices and multi-head attention."
+        },
+        {
+          "id": "top_ml_3",
+          "name": "Loss Functions & Regularization (L1/L2/Dropout)",
+          "difficulty": "Medium",
+          "estimated_hours": 2.5,
+          "priority": "Medium",
+          "is_completed": true,
+          "confidence_score": 90,
+          "notes": "Preventing overfitting in deep networks."
+        },
+        {
+          "id": "top_ml_4",
+          "name": "Convolutional Neural Networks (CNNs) & Pooling",
+          "difficulty": "Medium",
+          "estimated_hours": 2.5,
+          "priority": "Medium",
+          "is_completed": false,
+          "confidence_score": 60,
+          "notes": "Spatial feature hierarchy extraction."
+        }
+      ],
+      "created_at": "2026-08-16T06:52:41.271810"
+    },
+    {
+      "id": "subj_db_02",
+      "user_id": "demo_student_01",
+      "name": "Distributed Systems & Cloud",
+      "code": "CS-405",
+      "color": "#3B82F6",
+      "exam_date": "2026-09-06",
+      "target_score": 92,
+      "topics": [
+        {
+          "id": "top_ds_1",
+          "name": "Raft Consensus Algorithm & Leader Election",
+          "difficulty": "Hard",
+          "estimated_hours": 3.5,
+          "priority": "High",
+          "is_completed": false,
+          "confidence_score": 38,
+          "notes": "Log replication and term elections."
+        },
+        {
+          "id": "top_ds_2",
+          "name": "CAP Theorem & PACELC Trade-offs",
+          "difficulty": "Medium",
+          "estimated_hours": 2.0,
+          "priority": "High",
+          "is_completed": true,
+          "confidence_score": 95,
+          "notes": "Consistency vs Availability during network partitions."
+        },
+        {
+          "id": "top_ds_3",
+          "name": "Consistent Hashing & Distributed Caching",
+          "difficulty": "Medium",
+          "estimated_hours": 2.5,
+          "priority": "Medium",
+          "is_completed": false,
+          "confidence_score": 65,
+          "notes": "Virtual nodes and partition redistribution."
+        }
+      ],
+      "created_at": "2026-08-16T06:52:41.271810"
+    },
+    {
+      "id": "subj_dsa_03",
+      "user_id": "demo_student_01",
+      "name": "Algorithms & Optimization",
+      "code": "CS-302",
+      "color": "#10B981",
+      "exam_date": "2026-08-24",
+      "target_score": 90,
+      "topics": [
+        {
+          "id": "top_dsa_1",
+          "name": "Dynamic Programming (Knapsack & DP on Trees)",
+          "difficulty": "Hard",
+          "estimated_hours": 4.0,
+          "priority": "High",
+          "is_completed": false,
+          "confidence_score": 50,
+          "notes": "Optimal substructure and memoization state design."
+        },
+        {
+          "id": "top_dsa_2",
+          "name": "Graph Algorithms (Dijkstra, Bellman-Ford, A*)",
+          "difficulty": "Medium",
+          "estimated_hours": 3.0,
+          "priority": "High",
+          "is_completed": true,
+          "confidence_score": 88,
+          "notes": "Shortest path and heuristic exploration."
+        },
+        {
+          "id": "top_dsa_3",
+          "name": "Amortized Analysis & Disjoint Set Union (DSU)",
+          "difficulty": "Easy",
+          "estimated_hours": 1.5,
+          "priority": "Low",
+          "is_completed": true,
+          "confidence_score": 95,
+          "notes": "Path compression and union by rank."
+        }
+      ],
+      "created_at": "2026-08-16T06:52:41.271810"
+    },
+    {
+      "id": "589328c5-efbd-40bb-86b7-07f29411f17e",
+      "user_id": "demo_user_alex_01",
+      "name": "python",
+      "code": "PYTH",
+      "color": "#6366F1",
+      "exam_date": "2026-08-24",
+      "target_score": 85,
+      "topics": [
+        {
+          "id": "85486540-6e55-4663-989a-af3bb5688d0e",
+          "name": "Core Concepts",
+          "difficulty": "Hard",
+          "estimated_hours": 2.5,
+          "priority": "High",
+          "is_completed": true,
+          "confidence_score": 50,
+          "notes": "",
+          "completed_at": "2026-08-16T07:01:35.495770"
+        }
+      ],
+      "created_at": "2026-08-16T07:00:52.359421"
+    },
+    {
+      "id": "52ed4023-b81a-4817-a3a1-2d29ae05df4b",
+      "user_id": "demo_user_alex_01",
+      "name": "java",
+      "code": "JAVA",
+      "color": "#8B5CF6",
+      "exam_date": "2026-08-24",
+      "target_score": 85,
+      "topics": [
+        {
+          "id": "922ac0ea-0c2b-4e13-9d3b-6826b29a7e15",
+          "name": "Core Concepts",
+          "difficulty": "Hard",
+          "estimated_hours": 2.5,
+          "priority": "High",
+          "is_completed": true,
+          "confidence_score": 50,
+          "notes": "",
+          "completed_at": "2026-08-16T07:01:41.184428"
+        }
+      ],
+      "created_at": "2026-08-16T07:00:52.778206"
+    },
+    {
+      "id": "2f494800-d7a6-41e7-a842-1ecf0777de60",
+      "user_id": "demo_user_alex_01",
+      "name": "python",
+      "code": "PYTH",
+      "color": "#6366F1",
+      "exam_date": "2026-08-27",
+      "target_score": 85,
+      "topics": [
+        {
+          "id": "b639fbd6-645c-4852-a78a-a07a64bfe318",
+          "name": "Core Concepts",
+          "difficulty": "Hard",
+          "estimated_hours": 2.5,
+          "priority": "High",
+          "is_completed": false,
+          "confidence_score": 50,
+          "notes": "",
+          "completed_at": null
+        },
+        {
+          "id": "a07dcdfd-06df-4c26-a891-2804f91e414d",
+          "name": "Advanced Topics",
+          "difficulty": "Medium",
+          "estimated_hours": 2.5,
+          "priority": "High",
+          "is_completed": false,
+          "confidence_score": 50,
+          "notes": "",
+          "completed_at": null
+        },
+        {
+          "id": "f12a5bd9-2a99-463c-ab32-67c742e3f2a7",
+          "name": "Past Paper Analysis",
+          "difficulty": "Easy",
+          "estimated_hours": 2.5,
+          "priority": "Medium",
+          "is_completed": false,
+          "confidence_score": 50,
+          "notes": "",
+          "completed_at": null
+        }
+      ],
+      "created_at": "2026-08-16T08:38:05.844990"
+    }
+  ],
+  "study_plans": [],
+  "sessions": [
+    {
+      "id": "sess_01",
+      "user_id": "demo_student_01",
+      "subject_id": "subj_ai_ml_01",
+      "subject_name": "Machine Learning & Neural Nets",
+      "subject_color": "#8B5CF6",
+      "topic_id": "top_ml_1",
+      "topic_name": "Backpropagation & Gradient Descent",
+      "date": "2026-08-15",
+      "start_time": "09:00",
+      "duration_minutes": 90,
+      "session_type": "Study",
+      "difficulty": "Hard",
+      "is_completed": true,
+      "is_missed": false,
+      "notes": "Mastered matrix calculus proofs and SGD variants."
+    },
+    {
+      "id": "sess_02",
+      "user_id": "demo_student_01",
+      "subject_id": "subj_ai_ml_01",
+      "subject_name": "Machine Learning & Neural Nets",
+      "subject_color": "#8B5CF6",
+      "topic_id": "top_ml_2",
+      "topic_name": "Transformer Architecture & Self-Attention",
+      "date": "2026-08-16",
+      "start_time": "09:30",
+      "duration_minutes": 90,
+      "session_type": "Study",
+      "difficulty": "Hard",
+      "is_completed": false,
+      "is_missed": false,
+      "notes": "Focus on multi-head attention math and positional embeddings."
+    },
+    {
+      "id": "sess_03",
+      "user_id": "demo_student_01",
+      "subject_id": "subj_dsa_03",
+      "subject_name": "Algorithms & Optimization",
+      "subject_color": "#10B981",
+      "topic_id": "top_dsa_1",
+      "topic_name": "Dynamic Programming (Knapsack & DP on Trees)",
+      "date": "2026-08-16",
+      "start_time": "14:00",
+      "duration_minutes": 75,
+      "session_type": "Study",
+      "difficulty": "Hard",
+      "is_completed": false,
+      "is_missed": false,
+      "notes": "Solve 3 classic leetcode hard problems on DP state transitions."
+    },
+    {
+      "id": "sess_04",
+      "user_id": "demo_student_01",
+      "subject_id": "subj_db_02",
+      "subject_name": "Distributed Systems & Cloud",
+      "subject_color": "#3B82F6",
+      "topic_id": "top_ds_1",
+      "topic_name": "Raft Consensus Algorithm & Leader Election",
+      "date": "2026-08-17",
+      "start_time": "10:00",
+      "duration_minutes": 90,
+      "session_type": "Study",
+      "difficulty": "Hard",
+      "is_completed": false,
+      "is_missed": false,
+      "notes": "Review state machine safety invariants and heartbeat timers."
+    },
+    {
+      "id": "sess_05",
+      "user_id": "demo_student_01",
+      "subject_id": "subj_ai_ml_01",
+      "subject_name": "Machine Learning & Neural Nets",
+      "subject_color": "#8B5CF6",
+      "topic_id": "top_ml_1",
+      "topic_name": "Revision: Backpropagation Proofs",
+      "date": "2026-08-18",
+      "start_time": "11:30",
+      "duration_minutes": 45,
+      "session_type": "Revision",
+      "difficulty": "Medium",
+      "is_completed": false,
+      "is_missed": false,
+      "notes": "Spaced repetition 3-day recall check."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "aaa4feb5-5450-409a-9dd2-7368186fa015",
+      "title": "python Knowledge Diagnostic",
+      "subject_name": "python",
+      "topic_names": [
+        "Core Concepts"
+      ],
+      "questions": [
+        {
+          "id": "62124acc-f674-4dd3-b86b-c91167ef574a",
+          "question": "What is the foundational principle underlying Core Concepts in python?",
+          "options": [
+            "Minimizing system entropy and maximizing structured efficiency",
+            "Bypassing deterministic constraints using arbitrary state transitions",
+            "Static linear scaling without dynamic feedback loops",
+            "Sequential execution with unbounded memory allocations"
+          ],
+          "correct_option_index": 0,
+          "explanation": "In python, Core Concepts fundamentally relies on optimizing efficiency, structured bounds, and deterministic state management.",
+          "difficulty": "Medium",
+          "topic_tag": "Core Concepts"
+        },
+        {
+          "id": "6bb4f182-224a-4c56-a542-b1f0b6e2fc26",
+          "question": "When optimizing performance under Core Concepts, which trade-off is most critical to evaluate?",
+          "options": [
+            "Color depth vs typography hierarchy",
+            "Time complexity vs space/memory overhead",
+            "Network baud rate vs monitor refresh rate",
+            "Source file naming vs runtime throughput"
+          ],
+          "correct_option_index": 1,
+          "explanation": "Evaluating algorithmic time complexity versus space overhead is the cornerstone optimization trade-off for Core Concepts.",
+          "difficulty": "Medium",
+          "topic_tag": "Core Concepts"
+        },
+        {
+          "id": "18a0f2a1-d9bc-463a-bc43-96e16473fa57",
+          "question": "Which common pitfall or edge-case is frequently encountered during the application of Core Concepts?",
+          "options": [
+            "Exceeding font kerning thresholds",
+            "Off-by-one errors and unbounded boundary conditions",
+            "Over-indexing on localized aesthetic styles",
+            "Hardware parity checksum mismatch during sleep mode"
+          ],
+          "correct_option_index": 1,
+          "explanation": "Boundary conditions and off-by-one states represent the most frequent point of failure when implementing Core Concepts.",
+          "difficulty": "Medium",
+          "topic_tag": "Core Concepts"
+        },
+        {
+          "id": "90813c8d-f7ac-431c-a674-d167acb87c04",
+          "question": "How does spaced repetition and active recall enhance long-term mastery of Core Concepts?",
+          "options": [
+            "It relies exclusively on passive rereading before exams",
+            "It interrupts the forgetting curve by strengthening neural retrieval pathways",
+            "It reduces exam study hours to zero through automated memorization",
+            "It converts conceptual knowledge directly into sensory reflexes"
+          ],
+          "correct_option_index": 1,
+          "explanation": "Active retrieval forces neural synthesis, resetting and flattening Ebbinghaus's forgetting curve for resilient long-term retention.",
+          "difficulty": "Medium",
+          "topic_tag": "Core Concepts"
+        },
+        {
+          "id": "33d1fb08-4694-49da-96eb-5b3f774f2a64",
+          "question": "In real-world problem solving, how is Core Concepts synthesized with broader python architectures?",
+          "options": [
+            "As an isolated component that never communicates with external modules",
+            "As a core modular building block enabling scalable, testable logic",
+            "By replacing all other sub-domains completely",
+            "By executing only within mock unit test environments"
+          ],
+          "correct_option_index": 1,
+          "explanation": "Core Concepts acts as a composable subsystem that enhances modularity and testability within python.",
+          "difficulty": "Medium",
+          "topic_tag": "Core Concepts"
+        }
+      ],
+      "created_at": "2026-08-16T07:01:49.363583",
+      "user_id": "demo_user_alex_01"
+    }
+  ],
+  "quiz_submissions": [],
+  "notes": [],
+  "chat_messages": [],
+  "analytics": []
+}

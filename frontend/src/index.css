@@ -1,0 +1,319 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ══════════════════════════════════════════════
+   GLOBAL BASE
+══════════════════════════════════════════════ */
+@layer base {
+  body {
+    @apply bg-[#060912] text-slate-100 min-h-screen overflow-x-hidden;
+    font-family: 'Inter', 'Outfit', system-ui, sans-serif;
+  }
+
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   ANIMATED MESH BACKGROUND
+══════════════════════════════════════════════ */
+.mesh-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 0%, rgba(99, 102, 241, 0.12) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 50% at 80% 100%, rgba(139, 92, 246, 0.10) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 40% at 50% 50%, rgba(236, 72, 153, 0.04) 0%, transparent 70%),
+    #060912;
+}
+
+.mesh-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  animation: orb-drift 12s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes orb-drift {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(30px, -20px) scale(1.05); }
+  100% { transform: translate(-20px, 15px) scale(0.97); }
+}
+
+/* ══════════════════════════════════════════════
+   GLASS SYSTEM
+══════════════════════════════════════════════ */
+.glass-panel {
+  background: rgba(14, 18, 32, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.glass-card {
+  background: rgba(20, 26, 44, 0.60);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(99, 102, 241, 0.40);
+  box-shadow: 0 12px 40px -8px rgba(99, 102, 241, 0.15), 0 0 0 1px rgba(99, 102, 241, 0.10);
+  transform: translateY(-1px);
+}
+
+.glass-input {
+  background: rgba(10, 14, 26, 0.80);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.22s ease;
+}
+
+.glass-input:focus {
+  border-color: rgba(99, 102, 241, 0.60);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12), 0 0 20px rgba(99, 102, 241, 0.08);
+  outline: none;
+  background: rgba(14, 18, 32, 0.90);
+}
+
+/* ══════════════════════════════════════════════
+   PREMIUM GRADIENTS
+══════════════════════════════════════════════ */
+.grad-primary {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6, #a855f7);
+}
+
+.grad-surface {
+  background: linear-gradient(160deg, rgba(20,26,44,0.95) 0%, rgba(14,18,32,0.98) 100%);
+}
+
+.grad-hero {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #ec4899 100%);
+}
+
+.text-grad {
+  background: linear-gradient(135deg, #a5b4fc, #c084fc, #f0abfc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-grad-white {
+  background: linear-gradient(135deg, #ffffff, #e0e7ff, #c7d2fe);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ══════════════════════════════════════════════
+   GLOW EFFECTS
+══════════════════════════════════════════════ */
+.glow-primary  { box-shadow: 0 0 24px -4px rgba(99, 102, 241, 0.55); }
+.glow-purple   { box-shadow: 0 0 24px -4px rgba(168, 85, 247, 0.55); }
+.glow-emerald  { box-shadow: 0 0 24px -4px rgba(16, 185, 129, 0.50); }
+.glow-rose     { box-shadow: 0 0 24px -4px rgba(244, 63, 94, 0.50); }
+.glow-amber    { box-shadow: 0 0 24px -4px rgba(245, 158, 11, 0.50); }
+.glow-btn      { box-shadow: 0 8px 32px -4px rgba(99, 102, 241, 0.50), 0 0 0 1px rgba(99,102,241,0.20); }
+.glow-btn:hover{ box-shadow: 0 12px 40px -4px rgba(99, 102, 241, 0.70), 0 0 0 1px rgba(99,102,241,0.30); }
+
+/* ══════════════════════════════════════════════
+   BADGE & CHIP VARIANTS
+══════════════════════════════════════════════ */
+.badge-indigo  { @apply text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-500/15 text-indigo-300 border border-indigo-500/25; }
+.badge-purple  { @apply text-[10px] font-bold px-2 py-0.5 rounded-full bg-purple-500/15 text-purple-300 border border-purple-500/25; }
+.badge-emerald { @apply text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/25; }
+.badge-rose    { @apply text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/25; }
+.badge-amber   { @apply text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/25; }
+
+/* ══════════════════════════════════════════════
+   3D FLIP CARD
+══════════════════════════════════════════════ */
+.perspective-1000   { perspective: 1200px; }
+.transform-style-3d { transform-style: preserve-3d; }
+.backface-hidden    { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.rotate-y-180       { transform: rotateY(180deg); }
+
+/* ══════════════════════════════════════════════
+   SIDEBAR NAV ITEM
+══════════════════════════════════════════════ */
+.nav-item {
+  @apply flex items-center gap-3 px-3 py-2.5 rounded-2xl text-sm font-semibold
+         text-slate-400 hover:text-slate-100 transition-all duration-200 cursor-pointer relative;
+}
+
+.nav-item.active {
+  @apply text-indigo-300;
+  background: linear-gradient(135deg, rgba(99,102,241,0.18), rgba(139,92,246,0.10));
+  border: 1px solid rgba(99,102,241,0.25);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 4px 16px rgba(99,102,241,0.12);
+}
+
+.nav-item:hover:not(.active) {
+  background: rgba(255,255,255,0.04);
+}
+
+/* ══════════════════════════════════════════════
+   PROGRESS BAR ANIMATED
+══════════════════════════════════════════════ */
+.progress-bar {
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899);
+  background-size: 200% 100%;
+  animation: progress-shine 2.5s linear infinite;
+}
+
+@keyframes progress-shine {
+  0%   { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
+
+/* ══════════════════════════════════════════════
+   ANIMATED SHIMMER LOADER
+══════════════════════════════════════════════ */
+.shimmer {
+  background: linear-gradient(90deg,
+    rgba(255,255,255,0.04) 25%,
+    rgba(255,255,255,0.09) 50%,
+    rgba(255,255,255,0.04) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.8s infinite;
+}
+
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ══════════════════════════════════════════════
+   FLOATING ANIMATIONS
+══════════════════════════════════════════════ */
+@keyframes float-up {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+
+.float { animation: float-up 4s ease-in-out infinite; }
+.float-slow { animation: float-up 6s ease-in-out infinite; }
+.float-delayed { animation: float-up 4s ease-in-out 1.5s infinite; }
+
+/* ══════════════════════════════════════════════
+   PULSE RING (for icons)
+══════════════════════════════════════════════ */
+.ring-pulse::before {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 2px solid rgba(99, 102, 241, 0.4);
+  animation: ring-expand 2s ease-out infinite;
+}
+
+@keyframes ring-expand {
+  0%   { transform: scale(0.9); opacity: 1; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* ══════════════════════════════════════════════
+   COUNTDOWN PULSE (urgent)
+══════════════════════════════════════════════ */
+.urgent-pulse {
+  animation: urgent 1.5s ease-in-out infinite;
+}
+
+@keyframes urgent {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4); }
+  50%       { box-shadow: 0 0 0 8px rgba(239, 68, 68, 0); }
+}
+
+/* ══════════════════════════════════════════════
+   CUSTOM SCROLLBAR
+══════════════════════════════════════════════ */
+::-webkit-scrollbar       { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: rgba(6, 9, 18, 0.6); }
+::-webkit-scrollbar-thumb { background: rgba(99, 102, 241, 0.3); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(99, 102, 241, 0.6); }
+
+/* ══════════════════════════════════════════════
+   TOPIC TAG CHIP
+══════════════════════════════════════════════ */
+.topic-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid rgba(99,102,241,0.25);
+  background: rgba(99,102,241,0.10);
+  color: #a5b4fc;
+  transition: all 0.18s ease;
+}
+
+.topic-chip:hover {
+  border-color: rgba(99,102,241,0.55);
+  background: rgba(99,102,241,0.20);
+  color: #c7d2fe;
+}
+
+/* ══════════════════════════════════════════════
+   WIZARD STEP CONNECTOR
+══════════════════════════════════════════════ */
+.step-line {
+  height: 2px;
+  background: linear-gradient(90deg, rgba(99,102,241,0.6), rgba(139,92,246,0.3));
+  border-radius: 1px;
+  flex: 1;
+  margin: 0 8px;
+}
+
+/* ══════════════════════════════════════════════
+   CARD HOVER LIFT
+══════════════════════════════════════════════ */
+.card-lift {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+}
+.card-lift:hover {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow: 0 20px 50px -12px rgba(99,102,241,0.25);
+}
+
+/* ══════════════════════════════════════════════
+   ANIMATE-IN UTILITIES
+══════════════════════════════════════════════ */
+.animate-in { animation: animate-in 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.fade-in    { animation: fade-in 0.3s ease both; }
+
+@keyframes animate-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ══════════════════════════════════════════════
+   STAR FIELD (hero decoration)
+══════════════════════════════════════════════ */
+.star {
+  position: absolute;
+  border-radius: 50%;
+  background: white;
+  animation: twinkle var(--dur, 3s) ease-in-out infinite var(--delay, 0s);
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: var(--min-op, 0.2); transform: scale(1); }
+  50%       { opacity: var(--max-op, 0.8); transform: scale(1.3); }
+}
